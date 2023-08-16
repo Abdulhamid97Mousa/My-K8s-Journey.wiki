@@ -42,9 +42,9 @@ and virtual machines.
 
 Think of it this way:
 
-**• Apps ran on physical servers in the open-systems era (1980s and 1990s) **
-**• Apps ran in virtual machines in the virtualisation era (2000s and into the 2010s) **
-**• Apps run in containers in the cloud-native era (now) **
+*** Apps ran on physical servers in the open-systems era (1980s and 1990s) **
+*** Apps ran in virtual machines in the virtualisation era (2000s and into the 2010s) **
+*** Apps run in containers in the cloud-native era (now)** 
 
 While Kubernetes can orchestrate other workloads, including virtual machines, serverless
 functions, and WebAssembly, it’s most commonly used to orchestrate containerised
