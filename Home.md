@@ -9,7 +9,6 @@ The repository contains Study-Guide and exercises preparing for Certified Kubern
 Content present in the repository is inspierd by other people' sample exams, training exercises and my own invention. Use links below to check them out
 
 1. The Kubernetes Book by Nigel Poulton
-
 2. Kubernetes for the Absolute Beginners - Hands-on created by Mumshad mannambeth, Kodekloud Training.
 
 
@@ -22,15 +21,12 @@ clarify some jargon.
 
 An orchestrator is a system that deploys and manages applications. It can deploy your
 applications and dynamically respond to changes. For example, Kubernetes can:
-• Deploy your application
 
-• Scale it up and down dynamically based on demand
-
-• Self-heal it when things break
-
-• Perform zero-downtime rolling updates and rollbacks
-
-• Lots more…
+**• Deploy your application**
+**• Scale it up and down dynamically based on demand**
+**• Self-heal it when things break**
+**• Perform zero-downtime rolling updates and rollbacks**
+**• Lots more…**
 
 And the best part about Kubernetes… it does all of this orchestration without you having
 to supervise or get involved. Obviously, you have to set things up in the first place, but
@@ -46,11 +42,9 @@ and virtual machines.
 
 Think of it this way:
 
-• Apps ran on physical servers in the open-systems era (1980s and 1990s) 
-
-• Apps ran in virtual machines in the virtualisation era (2000s and into the 2010s) 
-
-• Apps run in containers in the cloud-native era (now) 
+**• Apps ran on physical servers in the open-systems era (1980s and 1990s) **
+**• Apps ran in virtual machines in the virtualisation era (2000s and into the 2010s) **
+**• Apps run in containers in the cloud-native era (now) **
 
 While Kubernetes can orchestrate other workloads, including virtual machines, serverless
 functions, and WebAssembly, it’s most commonly used to orchestrate containerised
@@ -71,17 +65,12 @@ A microservices app is built from lots of small, specialised, independent parts 
 together to form a meaningful application. For example, you might have an e-commerce
 app comprising all of the following small, specialised, independent components:
 
-• Web front-end 
-
-• Catalog service 
-
-• Shopping cart  
-
-• Authentication service 
-
-• Logging service 
-
-• Persistent store  
+**• Web front-end **
+**• Catalog service **
+**• Shopping cart  **
+**• Authentication service **
+**• Logging service **
+**• Persistent store  **
 
 As each of these features is developed and deployed as its own small app, or small service,
 we call each one a microservice. Typically, each is coded and owned by a different
@@ -89,20 +78,14 @@ development team. Each can have its own release cycle and can be scaled independ
 For example, you can patch and scale the shopping cart microservice without affecting
 any of the others.
 
-Building applications this way is vital for cloud-native features.
-
-For the most part, each microservice runs as a container. Assuming this e-commerce
+Building applications this way is vital for cloud-native features. For the most part, each microservice runs as a container. Assuming this e-commerce
 app with the 6 microservices, there’d be one or more web front-end containers, one or
-more catalog containers, one or more shopping cart containers etc.
-With all of this in mind, let’s re-phrase that definition that was full of buzzwords…
-Kubernetes deploys and manages (orchestrates) applications that are packaged and run
-as containers (containerized) and that are built in ways (cloud-native microservices)
-that allow them to scale, self-heal, and be updated in-line with modern cloud-like
-requirements.
+more catalog containers, one or more shopping cart containers etc. With all of this in mind, let’s re-phrase that definition that was full of buzzwords…
+Kubernetes deploys and manages (orchestrates) applications that are packaged and run as containers (containerized) and that are built in ways (cloud-native microservices) that allow them to scale, self-heal, and be updated in-line with modern cloud-like requirements.
 We’ll talk about these concepts a lot throughout the book, but for now, this should help
 you understand some of the main industry buzzwords.
 
-<details><summary>Kubernetes background (The Kubernetes Book)<summary>
+<details><summary> Kubernetes background (The Kubernetes Book) </summary>
 
 ## Where did Kubernetes come from
 
