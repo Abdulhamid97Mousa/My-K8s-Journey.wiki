@@ -22,11 +22,11 @@ clarify some jargon.
 An orchestrator is a system that deploys and manages applications. It can deploy your
 applications and dynamically respond to changes. For example, Kubernetes can:
 
-**- Deploy your application**
-**- Scale it up and down dynamically based on demand**
-**- Self-heal it when things break**
-**- Perform zero-downtime rolling updates and rollbacks**
-**- Lots more…**
+* Deploy your application
+* Scale it up and down dynamically based on demand
+* Self-heal it when things break
+* Perform zero-downtime rolling updates and rollbacks
+* Lots more…
 
 And the best part about Kubernetes… it does all of this orchestration without you having
 to supervise or get involved. Obviously, you have to set things up in the first place, but
